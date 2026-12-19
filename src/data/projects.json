@@ -80,7 +80,9 @@
       "/img/projects/chromebots-1.PNG"
     ],
     "desc": "An agent meta-harness built for connecting and managing major coding agents such as Claude Code, Pi coding agent, and OpenClaw. Instead of chats, it uses a ticket-based approach for creating and tracking tasks. It also supports AI workflows, where multiple AI agents can be combined into a complex workflow to handle coding pipelines or any other custom tasks.",
-    "links": [],
+    "links": [
+      {"name": "Source code", "ref": "https://github.com/hasindu-madushan/chromebots"}
+    ],
     "skills": [
       "AI agents",
       "Workflows",
